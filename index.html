@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aviation Question Bank - Professional Exam System - Weather Theory - Study</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="themes.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body class="landing-page" data-theme="dark">
+    <div class="noise-overlay"></div>
+    
+    <!-- Theme Toggle -->
+    <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+        ☀️
+    </button>
+    
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <div class="altitude-indicator">
+                        <span class="alt-value">QB</span>
+                    </div>
+                    <h1 class="site-title">Question Bank</h1>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h2 class="hero-title">
+                        <span class="title-line">Professional</span>
+                        <span class="title-line accent-text">Aviation Exam</span>
+                        <span class="title-line">Weather Theory - Study</span>
+                    </h2>
+                    <p class="hero-description">
+                        Comprehensive question bank designed for aviation professionals, 
+                        students pilots, and ground instructors. Test your knowledge 
+                        with immediate feedback and detailed explanations.
+                    </p>
+                    
+                    <div class="cta-section">
+                        <button id="startExamBtn" class="cta-button">
+                            <span class="btn-text">Start Examination</span>
+                            <span class="btn-icon">→</span>
+                        </button>
+                        
+                        <div class="student-id-input hidden" id="studentIdSection">
+                            <input 
+                                type="text" 
+                                id="studentIdInput" 
+                                placeholder="Enter Student ID"
+                                class="student-input"
+                            />
+                            <button id="beginExamBtn" class="begin-button">
+                                <span>Begin</span>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="features-grid">
+                        <div class="feature-item">
+                            <div class="feature-icon">✓</div>
+                            <div class="feature-text">Immediate Feedback</div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">📊</div>
+                            <div class="feature-text">Detailed Explanations</div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">📸</div>
+                            <div class="feature-text">Visual References</div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">🎯</div>
+                            <div class="feature-text">Progress Tracking</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-visual">
+                    <div class="visual-container">
+                        <div class="compass-rose">
+                            <div class="compass-ring"></div>
+                            <div class="compass-needle"></div>
+                            <div class="compass-cardinal n">N</div>
+                            <div class="compass-cardinal e">E</div>
+                            <div class="compass-cardinal s">S</div>
+                            <div class="compass-cardinal w">W</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="developer-info">
+                    <p class="developed-by">Developed by</p>
+                    <h3 class="developer-name">Feras Alfarsi</h3>
+                    
+                    <div class="credentials">
+                        <span class="credential">Legal Counsel</span>
+                        <span class="divider">•</span>
+                        <span class="credential">Commercial Pilot</span>
+                        <span class="divider">•</span>
+                        <span class="credential">Ground Instructor</span>
+                        <span class="divider">•</span>
+                        <span class="credential">Commercial Drone Pilot 107</span>
+                    </div>
+                    <h4 class="credential">0560600119 - feras1alfarsi@gmail.com</h4>
+                </div>
+                <div class="footer-meta">
+                    <p>&copy; 2026 Aviation Question Bank. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="api.js"></script>
+    <script src="landing.js"></script>
+</body>
+</html>

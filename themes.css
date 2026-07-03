@@ -1,0 +1,358 @@
+/**
+ * Theme Styles - Dark and Light Mode
+ * Defines CSS variables for both themes
+ */
+
+/* ==============================================
+   LIGHT THEME (Default Alternative)
+   ============================================== */
+
+/* ==============================================
+    LIGHT THEME - High Contrast Dark Variant
+   ============================================== */
+body[data-theme="light"] {
+    /* Primary Colors remain the same */
+    --primary: #1a365d;
+    --primary-light: #2d5a8c;
+    --primary-dark: #0f1f3d;
+    --accent: #e85d04;
+    --accent-light: #ff8c42;
+    --accent-dark: #dc2f02;
+    
+    /* Swapping Neutrals to Darker Tones for White Text */
+    --neutral-100: #0f1f3d; /* Darker background */
+    --neutral-200: #1a365d;
+    --neutral-300: #2d5a8c;
+    --neutral-700: #ffffff; 
+    --neutral-800: #ffffff;
+    --neutral-900: #ffffff; 
+    
+    --success: #2d6a4f;
+    --success-light: #40916c;
+    --error: #c1121f;
+    --error-light: #f94144;
+    
+    /* Backgrounds and Text */
+    --bg-primary: #1a365d;   /* Main background now dark blue */
+    --bg-secondary: #0f1f3d; /* Secondary panels now darker */
+    --text-primary: #ffffff; 
+    --text-secondary: #dee2e6;
+    --border-color: rgba(255, 255, 255, 0.1); /* Subtle white borders */
+}
+
+/* Light theme landing page */
+body[data-theme="light"].landing-page {
+    background: linear-gradient(135deg, #0f1f3d 0%, #1a365d 50%, #2d5a8c 100%);
+}
+
+/* Light theme exam page */
+body[data-theme="light"].exam-page {
+    background: var(--bg-primary);
+    color: var(--text-primary);
+}
+
+
+/* Ensure exam containers use the new dark background */
+body[data-theme="light"] .exam-content,
+body[data-theme="light"] .exam-header,
+body[data-theme="light"] .results-card,
+body[data-theme="light"] .stat-item {
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+    border-color: var(--border-color);
+}
+
+/* Update Option Buttons in Light Mode */
+body[data-theme="light"] .option-button {
+    background: var(--neutral-200);
+    color: #ffffff;
+    border-color: var(--border-color);
+}
+
+body[data-theme="light"] .option-button:hover:not(.disabled) {
+    background: var(--neutral-300);
+}
+
+
+/* Ensure specific text elements are white in Light Mode */
+body[data-theme="light"] .question-text,
+body[data-theme="light"] .explanation-title,
+body[data-theme="light"] .student-id-display,
+body[data-theme="light"] .question-counter,
+body[data-theme="light"] .score-display {
+    color: #ffffff;
+}
+
+body[data-theme="light"] .explanation-content {
+    color: var(--text-secondary); /* This will use the #dee2e6 you defined */
+}
+/* ==============================================
+   DARK THEME
+   ============================================== */
+
+body[data-theme="dark"] {
+    --primary: #4a90e2;
+    --primary-light: #64a3f5;
+    --primary-dark: #3a7bc8;
+    --accent: #ff6b35;
+    --accent-light: #ff8c5a;
+    --accent-dark: #e55a2b;
+    
+    --neutral-100: #1a1d23;
+    --neutral-200: #22262e;
+    --neutral-300: #2d3139;
+    --neutral-700: #c4c7cc;
+    --neutral-800: #e2e4e8;
+    --neutral-900: #f5f6f7;
+    
+    --success: #4ade80;
+    --success-light: #86efac;
+    --error: #ef4444;
+    --error-light: #f87171;
+    
+    --bg-primary: #1a1d23;
+    --bg-secondary: #22262e;
+    --text-primary: #f5f6f7;
+    --text-secondary: #c4c7cc;
+    --border-color: #2d3139;
+}
+
+/* Dark theme landing page */
+body[data-theme="dark"].landing-page {
+    background: linear-gradient(135deg, #0a0e14 0%, #1a1d23 50%, #22262e 100%);
+}
+
+/* Dark theme exam page */
+body[data-theme="dark"].exam-page {
+    background: var(--bg-primary);
+    color: var(--text-primary);
+}
+
+/* Dark theme exam content */
+body[data-theme="dark"] .exam-content {
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+}
+
+/* Dark theme exam header */
+body[data-theme="dark"] .exam-header {
+    background: var(--bg-secondary);
+    border-bottom-color: var(--border-color);
+}
+
+/* Dark theme text colors */
+body[data-theme="dark"] .question-text,
+body[data-theme="dark"] .explanation-title {
+    color: var(--text-primary);
+}
+
+body[data-theme="dark"] .student-id-display,
+body[data-theme="dark"] .question-counter,
+body[data-theme="dark"] .score-display,
+body[data-theme="dark"] .explanation-content {
+    color: var(--text-secondary);
+}
+
+/* Dark theme option buttons */
+body[data-theme="dark"] .option-button {
+    background: var(--bg-primary);
+    border-color: var(--border-color);
+    color: var(--text-primary);
+}
+
+body[data-theme="dark"] .option-button:hover:not(.disabled) {
+    background: var(--neutral-300);
+    border-color: var(--primary);
+}
+
+/* Dark theme explanation section */
+body[data-theme="dark"] .explanation-section {
+    background: var(--bg-primary);
+    border-left-color: var(--accent);
+}
+
+/* Dark theme results card */
+body[data-theme="dark"] .results-card {
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+}
+
+body[data-theme="dark"] .results-title {
+    color: var(--primary);
+}
+
+body[data-theme="dark"] .stat-item {
+    background: var(--bg-primary);
+}
+
+body[data-theme="dark"] .stat-label {
+    color: var(--text-secondary);
+}
+
+body[data-theme="dark"] .results-breakdown {
+    background: var(--bg-primary);
+    color: var(--text-secondary);
+}
+
+/* ==============================================
+   THEME TOGGLE BUTTON
+   ============================================== */
+
+.theme-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    transition: all var(--transition-base);
+    z-index: 1000;
+}
+
+.theme-toggle:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: scale(1.1) rotate(15deg);
+}
+
+.theme-toggle:active {
+    transform: scale(0.95);
+}
+
+body[data-theme="light"] .theme-toggle {
+    background: rgba(0, 0, 0, 0.1);
+    border-color: rgba(0, 0, 0, 0.2);
+}
+
+body[data-theme="light"] .theme-toggle:hover {
+    background: rgba(0, 0, 0, 0.2);
+}
+
+/* Theme toggle on exam page */
+.exam-page .theme-toggle {
+    background: var(--bg-secondary);
+    border-color: var(--border-color);
+}
+
+.exam-page .theme-toggle:hover {
+    background: var(--neutral-300);
+}
+
+/* ==============================================
+   LANDING PAGE ERROR MESSAGE
+   ============================================== */
+
+.landing-error {
+    display: none;
+    margin-top: var(--spacing-md);
+    padding: var(--spacing-sm) var(--spacing-md);
+    background: rgba(239, 68, 68, 0.2);
+    border: 1px solid var(--error);
+    border-radius: 8px;
+    color: var(--error-light);
+    font-size: 0.95rem;
+    animation: shake 0.3s ease;
+}
+
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-10px); }
+    75% { transform: translateX(10px); }
+}
+
+/* ==============================================
+   SMOOTH THEME TRANSITIONS
+   ============================================== */
+
+body {
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.exam-content,
+.exam-header,
+.option-button,
+.explanation-section,
+.results-card,
+.stat-item,
+.results-breakdown {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* ==============================================
+   ACCESSIBILITY IMPROVEMENTS
+   ============================================== */
+
+/* Focus visible for keyboard navigation */
+.theme-toggle:focus-visible,
+.cta-button:focus-visible,
+.begin-button:focus-visible,
+.student-input:focus-visible,
+.option-button:focus-visible,
+.nav-button:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+    :root {
+        --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.3);
+        --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+        --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.5);
+    }
+}
+
+/* Reduce motion for users who prefer it */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+    
+    .compass-rose {
+        animation: none;
+    }
+    
+    .altitude-indicator {
+        animation: none;
+    }
+}
+
+/* ==============================================
+   PRINT STYLES
+   ============================================== */
+
+@media print {
+    .theme-toggle,
+    .noise-overlay,
+    .exam-header,
+    .exam-navigation,
+    .loading-screen {
+        display: none !important;
+    }
+    
+    .exam-content {
+        box-shadow: none;
+        border: 1px solid #000;
+    }
+    
+    .option-button.correct {
+        background: #d4edda !important;
+        color: #000 !important;
+    }
+    
+    .option-button.incorrect {
+        background: #f8d7da !important;
+        color: #000 !important;
+    }
+}
